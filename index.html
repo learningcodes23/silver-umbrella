@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple coding for a simple presentation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background: #82CAFF; 
+            font-family: Arial, sans-serif;
+            color: #000000;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #82CAFF; 
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1, .script-text {
+            margin: 0;
+            color: #FFFFFF; 
+        }
+
+        section {
+            padding: 40px 20px;
+            margin: 20px auto;
+            width: 90%;
+            max-width: 800px;
+            background-color: #FFFFFF; 
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        section h2 {
+            margin-top: 0;
+            color: #82CAFF; 
+        }
+.video-container {
+    position: relative;
+    width: 80%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding-bottom: 56.25%; /* 16:9 ratio */
+    height: 0;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+        }
+        img {
+            height: auto;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Simple coding for a simple presentation</h1>
+    </header>
+
+    <section>
+        <h2>Watch the Video</h2>
+	<div class="video-container">
+    <iframe 
+        src="https://www.youtube.com/embed/uNrGh2eRvjQ"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+</div>
+</section>
+
+    <section>
+        <h2>About the Video</h2>
+        <p>
+           HTML coding is the foundation of creating web pages. HTML (HyperText Markup Language) is used to structure content on a website using simple tags such as headings, paragraphs, links, and images. In this tutorial, you will learn how HTML works, understand common tags, and create a simple web page step by step. It is perfect for beginners who want to start learning web development.
+        </p>
+    </section>
+</body>
+</html>
